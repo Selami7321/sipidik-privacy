@@ -51,7 +51,7 @@
   </header>
   <article data-lang="tr" lang="tr">
     <h1 class="t">Gizlilik Politikası</h1>
-    <p class="meta">Yürürlük ve son güncelleme: 14 Aralık 2026</p>
+    <p class="meta">Yürürlük ve son güncelleme: 15 Aralık 2026</p>
     <p>Bu politika, Google Play'de herkese açık olarak yayımlanan Android oyunu <b>Şıpıdık!</b> (uygulama kimliği <code>com.sipidik.oyun</code>, “Oyun”) hangi kişisel verileri, hangi amaçla ve nasıl işlediğini anlatır. Oyunu bağımsız bir geliştirici yayımlar ve verilerin sorumlusudur (“biz”). İletişim: <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>.</p>
     <p>Oyun çocuklar dahil her yaştan oyuncu içindir ve Google Play Aileler politikasına uygun hazırlanmıştır. Bu politika Oyunu indirdiğin her ülkede geçerlidir. Dört dilde sunulur; aralarında fark olursa Türkçe metin esas alınır.</p>
     
@@ -59,9 +59,9 @@
     <ul>
       <li>Hesap açman gerekmez. Ad, e-posta, telefon numarası, rehber, fotoğraf, mikrofon ya da kesin konum istemiyoruz.</li>
       <li>Oyun ilerlemen, ayarların ve skorların yalnızca kendi telefonunda saklanır.</li>
-      <li>Oyunda gerçek parayla satın alma yoktur. Altın yalnızca oynayarak ya da isteğe bağlı reklam izleyerek kazanılır ve parayla değiştirilemez.</li>
+      <li>Oyun ücretsizdir. İstersen Google Play üzerinden gerçek parayla <b>elmas</b> satın alabilirsin; ödemeyi tamamen Google Play yapar, kart bilgilerini biz hiç görmeyiz. Altın oynayarak, reklam izleyerek ya da elmasla kazanılır ve paraya çevrilemez.</li>
       <li>Verilerini satmıyoruz. Reklamlar herkese çocuk ayarlarıyla gösterilir: kişiselleştirilmez, reklam kimliği kullanılmaz ve yalnızca genel izleyiciye (G) uygun reklamlar çıkar.</li>
-      <li>Çevrimiçi odada ve dünya sıralamasında oyuncuların yazdığı adlar değil, otomatik balık adları görünür. Oyuncular birbirine mesaj yazamaz.</li>
+      <li>Çevrimiçi odada ve dünya sıralamasında oyuncuların yazdığı adlar değil, otomatik balık adları görünür. Oyuncular birbirine yazı yazamaz; yalnızca hazır balık ifadeleri ve hazır kısa mesajlar (ör. “İyi oyun!”) gönderebilir.</li>
     </ul>
     
     <h2>1. İşlenen veriler, amaçları ve saklama süreleri</h2>
@@ -69,8 +69,10 @@
       <tr><th>Veri</th><th>Nerede / kim</th><th>Amaç</th><th>Saklama</th></tr>
       <tr><td>Yıldızlar, altın, balık ve kapaklar, güçlendirmeler, takma ad, ses/dil ayarları, yerel skor tablosu, günlük seri</td><td>Yalnızca telefonun</td><td>Oyunun çalışması</td><td>Uygulamayı silene ya da verilerini temizleyene kadar</td></tr>
       <tr><td>Rastgele anonim kullanıcı kimliği (kişiyi tanıtmaz)</td><td>Google Firebase Authentication</td><td>Çevrimiçi odaya güvenli katılım</td><td>Silinene kadar; istersen hemen sileriz</td></tr>
-      <tr><td>Oda kodu, otomatik balık adları (ör. “Mavi 42”), seçilen balık, oyun hamleleri, zaman bilgisi</td><td>Google Cloud Firestore</td><td>Çevrimiçi oyunu oyuncular arasında eşlemek</td><td>Oda oluşturulduktan sonra otomatik silinir (genellikle 1–3 gün)</td></tr>
+      <tr><td>Oda kodu, otomatik balık adları (ör. “Mavi 42”), seçilen balık, oyun hamleleri, son gönderilen hazır tepki, zaman bilgisi</td><td>Google Cloud Firestore</td><td>Çevrimiçi oyunu oyuncular arasında eşlemek</td><td>Oda oluşturulduktan sonra otomatik silinir (genellikle 1–3 gün)</td></tr>
       <tr><td>Dünya sıralaması: en iyi skor, seçilen balık, otomatik numara (ör. “Altın 42”), zaman bilgisi</td><td>Google Cloud Firestore</td><td>Oyuncuların en iyi skorlarını sıralamak</td><td>Silinene kadar; istersen hemen sileriz</td></tr>
+      <tr><td>Hediye kodu: hediye türü, gönderenin balık adı ve numarası, rastgele kimlikler, alındı bilgisi</td><td>Google Cloud Firestore</td><td>Hediyeyi bir kez ve doğru kişiye teslim etmek</td><td>Silinene kadar; istersen hemen sileriz</td></tr>
+      <tr><td>Satın alma onayı (Google Play satın alma jetonu ve ürün)</td><td>Telefonun ve Google Play</td><td>Elmasları teslim etmek, aynı satın almanın iki kez verilmesini önlemek</td><td>Telefonda uygulama silinene kadar; Google Play'de Google'ın kurallarına göre</td></tr>
       <tr><td>Cihaz/uygulama bilgisi, IP adresi (yaklaşık ülke/şehir), reklam etkileşimleri, teşhis verileri. Reklam kimliği <b>kullanılmaz</b>.</td><td>Google AdMob (çocuk ayarlarıyla)</td><td>Kişiselleştirilmemiş ödüllü reklam göstermek, ölçmek, dolandırıcılığı önlemek</td><td>Google'ın kendi saklama kurallarına göre</td></tr>
       </table>
     <p>Oyunda yazdığın ad yalnızca telefonundaki skor tablosunda görünür ve hiçbir yere gönderilmez; dünya sıralamasına yalnızca balık adı, numara ve skor gider. Meydan okuma ya da oda kodunu paylaştığında, paylaşma ekranında seçtiğin uygulamaya yalnızca kod, oyun modu ve puan gider.</p>
@@ -78,11 +80,14 @@
     <h2>2. Reklamlar</h2>
     <p>Oyunda yalnızca <b>ödüllü reklamlar</b> vardır: oyuncu kendisi isterse bir düğmeye basarak izler, karşılığında oyun içi altın alır; reklam izlemeden de oyunun tamamı oynanabilir. Zorla açılan, oyunu kesen reklam yoktur ve günde en fazla 8 reklam izlenebilir. Reklamları Google AdMob sunar ve <b>bütün oyunculara çocuk ayarlarıyla</b> istenir: “çocuklara yönelik muamele” ve “rıza yaşının altındaki kullanıcı” işaretleri açıktır, reklam içeriği en fazla “G” (genel izleyici) düzeyindedir. Bu yüzden reklamlar kişiselleştirilmez, ilgi alanına dayalı reklam ve yeniden hedefleme yapılmaz, reklam kimliği toplanmaz. AdMob, Google Play Aileler politikası için kendi uygunluğunu onaylamış bir reklam ağıdır. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google, iş ortaklarının uygulamalarından gelen bilgileri nasıl kullanır</a>, <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://firebase.google.com/support/privacy">Firebase gizlilik</a>.</p>
     
+    <h2>Satın almalar</h2>
+    <p>Elmas satın almak tamamen isteğe bağlıdır; oyunun tamamı elmas almadan oynanabilir. Ödeme Google Play üzerinden yapılır; kart ve ödeme bilgilerini yalnızca Google görür. Biz sadece satın almanın tamamlandığı bilgisini ve ürünü alırız, bunu da telefonundan başka bir yere göndermeyiz. Fiyatlar satın almadan önce Google Play ekranında gösterilir. İade talepleri Google Play'in iade kurallarına göre yapılır. Ebeveynler, Google Play ayarlarından (ve Google Family Link ile) her satın alma için şifre ya da onay isteyebilir.</p>
+    
     <h2>3. Hukuki sebepler</h2>
     <p>Verileri; istediğin hizmeti sunmak (sözleşmenin kurulması ve ifası), Oyunun güvenliği ve hataların önlenmesi gibi meşru menfaatler temelinde işleriz. Kişiselleştirilmiş reklam yapılmadığı için reklamlar için rıza istenmez; bir veli verilerin silinmesini istediğinde hemen sileriz. Bu, Türkiye'de 6698 sayılı KVKK'nın 5. maddesi, Avrupa'da GDPR'ın 6. ve 8. maddeleri kapsamındadır.</p>
     
     <h2>4. Uygulama izinleri</h2>
-    <p>Oyun yalnızca şu Android izinlerini kullanır: <b>İnternet</b> (çevrimiçi oda ve reklamlar), <b>Titreşim</b> (oyun içi geri bildirim, ayarlardan kapatılabilir). Reklam kimliği izni uygulamadan özellikle kaldırılmıştır. Kamera, mikrofon, konum, rehber ya da dosya izni istenmez.</p>
+    <p>Oyun yalnızca şu Android izinlerini kullanır: <b>İnternet</b> (çevrimiçi oda, sıralama, hediyeler ve reklamlar), <b>Titreşim</b> (oyun içi geri bildirim, ayarlardan kapatılabilir) ve <b>Google Play faturalandırma</b> (elmas satın alma). Reklam kimliği izni uygulamadan özellikle kaldırılmıştır. Kamera, mikrofon, konum, rehber ya da dosya izni istenmez.</p>
     
     <h2>5. Paylaşım ve yurt dışına aktarım</h2>
     <p>Verileri yalnızca yukarıdaki hizmet sağlayıcılarla (Google LLC ve bağlı şirketleri) paylaşırız. Bu hizmetler verileri Türkiye ve Avrupa dışındaki sunucularda işleyebilir; aktarımlar Google'ın standart sözleşme hükümleri gibi güvencelerle yapılır. Kanunen zorunlu olmadıkça verileri başka kimseyle paylaşmaz ve satmayız.</p>
@@ -91,9 +96,9 @@
     <p>Oyun 13 yaş altındaki çocuklar dahil her yaş için uygundur. Çocukların gizliliği için:</p>
     <ul>
       <li>Hesap, ad, e-posta, telefon, fotoğraf, ses ya da konum istenmez.</li>
-      <li>Oyuncular birbirine mesaj yazamaz; çevrimiçi odada ve dünya sıralamasında yalnızca otomatik balık adları görünür.</li>
+      <li>Oyuncular birbirine yazı yazamaz; düellolarda yalnızca hazır balık ifadeleri ve hazır kısa mesajlar gönderilebilir. Çevrimiçi odada, dünya sıralamasında ve hediyelerde yalnızca otomatik balık adları görünür.</li>
       <li>Reklamlar kişiselleştirilmez, reklam kimliği kullanılmaz, yalnızca “G” düzeyinde reklam gösterilir.</li>
-      <li>Gerçek parayla satın alma yoktur. Google hesabıyla giriş ve Google Play Oyunlar kullanılmaz.</li>
+      <li>Elmas satın almak isteğe bağlıdır ve her satın alma Google Play'in ödeme onayından geçer. Elmas ekranında çocuklara satın almadan önce bir yetişkine sormaları hatırlatılır. Google hesabıyla giriş ve Google Play Oyunlar kullanılmaz.</li>
     </ul>
     <p>Bu uygulamalar ABD'deki COPPA, Avrupa'daki GDPR (8. madde) ve Türkiye'deki KVKK'ya uygun olacak şekilde tasarlanmıştır. Veliler çocuklarıyla ilgili verilerin gösterilmesini ya da silinmesini <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a> adresinden isteyebilir; telefondaki her şey uygulama silinince silinir.</p>
     
@@ -101,7 +106,7 @@
     <p>Nerede yaşarsan yaşa, bize yazarak verilerine erişmeyi, düzeltilmesini ya da silinmesini, işlemenin kısıtlanmasını, itiraz etmeyi ve verilerinin taşınmasını isteyebilirsin. Türkiye'de KVKK 11. madde, Avrupa'da GDPR 15–22. maddeler, Brezilya'da LGPD ve ABD'nin bazı eyaletlerinde (örneğin Kaliforniya) eyalet gizlilik yasaları bu hakları tanır. Ayrıca bulunduğun ülkenin veri koruma kurumuna (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunabilirsin.</p>
     <ul>
       <li>Telefondaki veriler: uygulamayı silmek ya da Android ayarlarından verilerini temizlemek yeterlidir.</li>
-      <li>Çevrimiçi oda kayıtları, sıralama skorları ve anonim kimlik: <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a> adresine yaz; varsa oda kodunu ekle. En geç 30 gün içinde yanıt veririz.</li>
+      <li>Çevrimiçi oda kayıtları, sıralama skorları, hediye kodları ve anonim kimlik: <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a> adresine yaz; varsa oda kodunu ekle. En geç 30 gün içinde yanıt veririz.</li>
       <li>Kaliforniya ve diğer ABD eyaletleri: Kişisel bilgileri satmayız ve hedefli reklam için paylaşmayız. Haklarını kullandığın için sana farklı davranmayız.</li>
     </ul>
     
@@ -116,7 +121,7 @@
   </article>
   <article data-lang="en" lang="en">
     <h1 class="t">Privacy Policy</h1>
-    <p class="meta">Effective and last updated: 14 December 2026</p>
+    <p class="meta">Effective and last updated: 15 December 2026</p>
     <p>This policy explains which personal data the Android game <b>Şıpıdık!</b> (app ID <code>com.sipidik.oyun</code>, the “Game”), published publicly on Google Play, processes, why and how. The Game is published by an independent developer, who is the data controller (“we”). Contact: <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>.</p>
     <p>The Game is for players of all ages, including children, and is designed to meet the Google Play Families policy. This policy applies in every country where you download the Game. It is provided in four languages; if they differ, the Turkish text prevails.</p>
     
@@ -124,9 +129,9 @@
     <ul>
       <li>No account is needed. We don't ask for your name, email, phone number, contacts, photos, microphone or precise location.</li>
       <li>Your progress, settings and scores are stored only on your own phone.</li>
-      <li>There are no real-money purchases. Gold is earned only by playing or by choosing to watch ads, and cannot be exchanged for money.</li>
+      <li>The Game is free. You can optionally buy <b>diamonds</b> with real money through Google Play; Google Play handles the whole payment and we never see card details. Gold is earned by playing, watching ads or with diamonds, and cannot be exchanged for money.</li>
       <li>We do not sell your data. Ads are requested for everyone with child-safe settings: no personalisation, no advertising ID and only ads suitable for general audiences (G).</li>
-      <li>Online rooms and the world ranking show automatic fish names, not names players type. Players cannot send each other messages.</li>
+      <li>Online rooms and the world ranking show automatic fish names, not names players type. Players cannot type messages to each other; they can only send ready-made fish expressions and short preset messages (e.g. “Good game!”).</li>
     </ul>
     
     <h2>1. Data processed, purposes and retention</h2>
@@ -134,8 +139,10 @@
       <tr><th>Data</th><th>Where / who</th><th>Purpose</th><th>Retention</th></tr>
       <tr><td>Stars, gold, fish and lids, boosts, nickname, sound/language settings, local leaderboard, daily streak</td><td>Only your phone</td><td>Running the Game</td><td>Until you uninstall the app or clear its data</td></tr>
       <tr><td>Random anonymous user ID (does not identify you)</td><td>Google Firebase Authentication</td><td>Joining online rooms securely</td><td>Until deleted; we delete it on request</td></tr>
-      <tr><td>Room code, automatic fish names (e.g. “Blue 42”), chosen fish, game moves, timestamps</td><td>Google Cloud Firestore</td><td>Syncing online games between players</td><td>Deleted automatically after the room is created (usually 1–3 days)</td></tr>
+      <tr><td>Room code, automatic fish names (e.g. “Blue 42”), chosen fish, game moves, the last preset reaction sent, timestamps</td><td>Google Cloud Firestore</td><td>Syncing online games between players</td><td>Deleted automatically after the room is created (usually 1–3 days)</td></tr>
       <tr><td>World ranking: best score, chosen fish, automatic number (e.g. “Gold 42”), timestamp</td><td>Google Cloud Firestore</td><td>Ranking players' best scores</td><td>Until deleted; we delete it on request</td></tr>
+      <tr><td>Gift code: gift type, sender's fish name and number, random IDs, claimed status</td><td>Google Cloud Firestore</td><td>Delivering the gift once, to the right person</td><td>Until deleted; we delete it on request</td></tr>
+      <tr><td>Purchase confirmation (Google Play purchase token and product)</td><td>Your phone and Google Play</td><td>Delivering diamonds and preventing the same purchase from being granted twice</td><td>On the phone until the app is uninstalled; at Google Play under Google's rules</td></tr>
       <tr><td>Device/app information, IP address (approximate country/city), ad interactions, diagnostics. The advertising ID is <b>not</b> used.</td><td>Google AdMob (child-safe settings)</td><td>Showing and measuring non-personalised rewarded ads, preventing fraud</td><td>According to Google's retention rules</td></tr>
       </table>
     <p>The name you type in the Game only appears in the score table on your phone and is never sent anywhere; only the fish name, number and score go to the world ranking. When you share a challenge or room code, only the code, game mode and score go to the app you pick in the share sheet.</p>
@@ -143,11 +150,14 @@
     <h2>2. Ads</h2>
     <p>The Game only has <b>rewarded ads</b>: a player chooses to tap a button and watch one, and gets in-game gold in return; the whole game can be played without watching ads. There are no forced ads that interrupt play, and at most 8 ads can be watched per day. Ads are served by Google AdMob and are requested <b>for every player with child-safe settings</b>: the “child-directed treatment” and “under the age of consent” flags are on and ad content is limited to “G” (general audiences). So ads are not personalised, there is no interest-based advertising or remarketing, and no advertising ID is collected. AdMob is an ad network that has self-certified compliance with the Google Play Families policy. Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
     
+    <h2>Purchases</h2>
+    <p>Buying diamonds is entirely optional; the whole game can be played without them. Payment is made through Google Play, and only Google sees card and payment details. We only receive confirmation that a purchase was completed and which product it was, and we don't send this anywhere off your phone. Prices are shown on the Google Play screen before you buy. Refunds follow Google Play's refund policy. Parents can require a password or approval for every purchase in Google Play settings (and with Google Family Link).</p>
+    
     <h2>3. Legal bases</h2>
     <p>We process data to provide the service you request (entering into and performing a contract), for legitimate interests such as keeping the Game secure and preventing errors, Because ads are never personalised, no consent is requested for ads; if a parent asks us to delete data, we delete it right away. This covers Article 5 of Türkiye's Law No. 6698 (KVKK) and Articles 6 and 8 of the GDPR.</p>
     
     <h2>4. App permissions</h2>
-    <p>The Game only uses these Android permissions: <b>Internet</b> (online rooms and ads), <b>Vibration</b> (in-game feedback, can be turned off in Settings). The advertising ID permission has been deliberately removed from the app. It does not ask for camera, microphone, location, contacts or file access.</p>
+    <p>The Game only uses these Android permissions: <b>Internet</b> (online rooms, rankings, gifts and ads), <b>Vibration</b> (in-game feedback, can be turned off in Settings) and <b>Google Play billing</b> (buying diamonds). The advertising ID permission has been deliberately removed from the app. It does not ask for camera, microphone, location, contacts or file access.</p>
     
     <h2>5. Sharing and international transfers</h2>
     <p>We share data only with the service providers above (Google LLC and its affiliates). These services may process data on servers outside Türkiye and Europe; transfers rely on safeguards such as Google's standard contractual clauses. Unless required by law, we do not share your data with anyone else and we do not sell it.</p>
@@ -156,9 +166,9 @@
     <p>The Game is suitable for all ages, including children under 13. To protect children's privacy:</p>
     <ul>
       <li>No account, name, email, phone number, photos, audio or location is requested.</li>
-      <li>Players cannot message each other; online rooms and the world ranking only show automatic fish names.</li>
+      <li>Players cannot type to each other; in duels they can only send ready-made fish expressions and preset short messages. Online rooms, the world ranking and gifts only show automatic fish names.</li>
       <li>Ads are not personalised, no advertising ID is used and only “G”-rated ads are shown.</li>
-      <li>There are no real-money purchases. Google account sign-in and Google Play Games are not used.</li>
+      <li>Buying diamonds is optional and every purchase goes through Google Play's payment approval. The diamond screen reminds children to ask a grown-up before buying. Google account sign-in and Google Play Games are not used.</li>
     </ul>
     <p>These practices are designed to comply with COPPA in the US, the GDPR (Article 8) in Europe and the KVKK in Türkiye. Parents can ask to review or delete data about their child at <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>; everything on the phone is deleted when the app is uninstalled.</p>
     
@@ -166,7 +176,7 @@
     <p>Wherever you live, you can write to us to access, correct or delete your data, restrict or object to processing, and receive your data in a portable form. These rights are recognised by Article 11 of the KVKK in Türkiye, Articles 15–22 of the GDPR in Europe, the LGPD in Brazil and state privacy laws in some US states (such as California). You may also complain to your local data protection authority.</p>
     <ul>
       <li>Data on your phone: uninstall the app or clear its data in Android settings.</li>
-      <li>Online room records, ranking scores and anonymous ID: write to <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>, adding the room code if you have it. We reply within 30 days at the latest.</li>
+      <li>Online room records, ranking scores, gift codes and anonymous ID: write to <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>, adding the room code if you have it. We reply within 30 days at the latest.</li>
       <li>California and other US states: we do not sell personal information or share it for targeted advertising. We will not treat you differently for using your rights.</li>
     </ul>
     
@@ -181,7 +191,7 @@
   </article>
   <article data-lang="de" lang="de">
     <h1 class="t">Datenschutzerklärung</h1>
-    <p class="meta">Gültig ab und zuletzt aktualisiert: 14. Dezember 2026</p>
+    <p class="meta">Gültig ab und zuletzt aktualisiert: 15. Dezember 2026</p>
     <p>Diese Erklärung beschreibt, welche personenbezogenen Daten das öffentlich bei Google Play veröffentlichte Android-Spiel <b>Şıpıdık!</b> (App-ID <code>com.sipidik.oyun</code>, das „Spiel“) verarbeitet, wozu und wie. Das Spiel wird von einem unabhängigen Entwickler veröffentlicht, der Verantwortlicher im Sinne des Datenschutzrechts ist („wir“). Kontakt: <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>.</p>
     <p>Das Spiel ist für Spieler jeden Alters gedacht, auch für Kinder, und erfüllt die Familienrichtlinie von Google Play. Diese Erklärung gilt in jedem Land, in dem du das Spiel herunterlädst. Sie liegt in vier Sprachen vor; bei Abweichungen ist der türkische Text maßgeblich.</p>
     
@@ -189,9 +199,9 @@
     <ul>
       <li>Du brauchst kein Konto. Wir fragen nicht nach Name, E-Mail, Telefonnummer, Kontakten, Fotos, Mikrofon oder genauem Standort.</li>
       <li>Spielstand, Einstellungen und Punkte werden nur auf deinem eigenen Handy gespeichert.</li>
-      <li>Es gibt keine Käufe mit echtem Geld. Gold bekommst du nur durch Spielen oder freiwilliges Ansehen von Werbung; es lässt sich nicht in Geld umtauschen.</li>
+      <li>Das Spiel ist kostenlos. Optional kannst du über Google Play mit echtem Geld <b>Diamanten</b> kaufen; die Zahlung wickelt Google Play komplett ab, Kartendaten sehen wir nie. Gold gibt es durch Spielen, Werbevideos oder Diamanten; es lässt sich nicht in Geld umtauschen.</li>
       <li>Wir verkaufen deine Daten nicht. Werbung wird für alle mit Kinderschutz-Einstellungen angefordert: keine Personalisierung, keine Werbe-ID und nur Anzeigen für ein allgemeines Publikum (G).</li>
-      <li>In Onlineräumen und in der Weltrangliste erscheinen automatische Fischnamen statt selbst eingegebener Namen. Spieler können sich keine Nachrichten schreiben.</li>
+      <li>In Onlineräumen und in der Weltrangliste erscheinen automatische Fischnamen statt selbst eingegebener Namen. Spieler können sich nichts schreiben; sie können nur fertige Fisch-Gesichter und vorgegebene kurze Nachrichten (z. B. „Gutes Spiel!“) senden.</li>
     </ul>
     
     <h2>1. Verarbeitete Daten, Zwecke und Speicherdauer</h2>
@@ -199,8 +209,10 @@
       <tr><th>Daten</th><th>Wo / wer</th><th>Zweck</th><th>Speicherdauer</th></tr>
       <tr><td>Sterne, Gold, Fische und Deckel, Boosts, Spitzname, Ton-/Spracheinstellungen, lokale Bestenliste, Tagesserie</td><td>Nur dein Handy</td><td>Betrieb des Spiels</td><td>Bis du die App deinstallierst oder ihre Daten löschst</td></tr>
       <tr><td>Zufällige anonyme Nutzer-ID (identifiziert dich nicht)</td><td>Google Firebase Authentication</td><td>Sicherer Beitritt zu Onlineräumen</td><td>Bis zur Löschung; auf Wunsch sofort gelöscht</td></tr>
-      <tr><td>Raumcode, automatische Fischnamen (z. B. „Blau 42“), gewählte Fische, Spielzüge, Zeitstempel</td><td>Google Cloud Firestore</td><td>Abgleich von Onlinespielen zwischen Spielern</td><td>Nach dem Erstellen des Raums automatisch gelöscht (meist 1–3 Tage)</td></tr>
+      <tr><td>Raumcode, automatische Fischnamen (z. B. „Blau 42“), gewählte Fische, Spielzüge, die zuletzt gesendete vorgegebene Reaktion, Zeitstempel</td><td>Google Cloud Firestore</td><td>Abgleich von Onlinespielen zwischen Spielern</td><td>Nach dem Erstellen des Raums automatisch gelöscht (meist 1–3 Tage)</td></tr>
       <tr><td>Weltrangliste: bestes Ergebnis, gewählter Fisch, automatische Nummer (z. B. „Gold 42“), Zeitstempel</td><td>Google Cloud Firestore</td><td>Rangliste der besten Ergebnisse</td><td>Bis zur Löschung; auf Wunsch sofort gelöscht</td></tr>
+      <tr><td>Geschenkcode: Art des Geschenks, Fischname und Nummer des Absenders, zufällige IDs, Abholstatus</td><td>Google Cloud Firestore</td><td>Das Geschenk einmal an die richtige Person übergeben</td><td>Bis zur Löschung; auf Wunsch sofort gelöscht</td></tr>
+      <tr><td>Kaufbestätigung (Google-Play-Kauftoken und Produkt)</td><td>Dein Handy und Google Play</td><td>Diamanten gutschreiben und doppelte Gutschriften verhindern</td><td>Auf dem Handy bis zur Deinstallation; bei Google Play nach den Regeln von Google</td></tr>
       <tr><td>Geräte-/App-Informationen, IP-Adresse (ungefähres Land/Stadt), Anzeigeninteraktionen, Diagnosedaten. Die Werbe-ID wird <b>nicht</b> verwendet.</td><td>Google AdMob (Kinderschutz-Einstellungen)</td><td>Nicht personalisierte Werbevideos ausliefern und messen, Betrug verhindern</td><td>Nach den Speicherregeln von Google</td></tr>
       </table>
     <p>Der Name, den du im Spiel eingibst, erscheint nur in der Bestenliste auf deinem Handy und wird nirgendwohin gesendet; an die Weltrangliste gehen nur Fischname, Nummer und Punktzahl. Wenn du einen Herausforderungs- oder Raumcode teilst, gehen nur Code, Spielmodus und Punkte an die App, die du im Teilen-Menü auswählst.</p>
@@ -208,11 +220,14 @@
     <h2>2. Werbung</h2>
     <p>Im Spiel gibt es nur <b>Werbevideos mit Belohnung</b>: Ein Spieler tippt selbst auf einen Knopf, um eines anzusehen, und bekommt dafür Gold im Spiel; das ganze Spiel ist auch ohne Werbung spielbar. Es gibt keine erzwungene Werbung, die das Spiel unterbricht, und höchstens 8 Videos pro Tag. Die Werbung liefert Google AdMob; sie wird <b>für alle Spieler mit Kinderschutz-Einstellungen</b> angefordert: Die Kennzeichnungen „an Kinder gerichtet“ und „unter dem Einwilligungsalter“ sind aktiv, und der Anzeigeninhalt ist auf „G“ (allgemeines Publikum) begrenzt. Deshalb wird Werbung nicht personalisiert, es gibt keine interessenbasierte Werbung und kein Remarketing, und es wird keine Werbe-ID erhoben. AdMob ist ein Werbenetzwerk, das seine Konformität mit der Familienrichtlinie von Google Play selbst zertifiziert hat. Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Partner-Apps verwendet</a>, <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>, <a href="https://firebase.google.com/support/privacy">Firebase-Datenschutz</a>.</p>
     
+    <h2>Käufe</h2>
+    <p>Diamanten zu kaufen ist völlig freiwillig; das ganze Spiel ist auch ohne sie spielbar. Bezahlt wird über Google Play, Karten- und Zahlungsdaten sieht nur Google. Wir erhalten nur die Bestätigung, dass ein Kauf abgeschlossen wurde, und welches Produkt es war, und senden das nicht von deinem Handy weg. Die Preise werden vor dem Kauf im Google-Play-Fenster angezeigt. Erstattungen richten sich nach den Erstattungsrichtlinien von Google Play. Eltern können in den Google-Play-Einstellungen (und mit Google Family Link) für jeden Kauf ein Passwort oder eine Genehmigung verlangen.</p>
+    
     <h2>3. Rechtsgrundlagen</h2>
     <p>Wir verarbeiten Daten, um den gewünschten Dienst zu erbringen (Vertragsanbahnung und -erfüllung, Art. 6 Abs. 1 lit. b DSGVO), aufgrund berechtigter Interessen wie Sicherheit des Spiels und Fehlervermeidung (lit. f) Da Werbung nie personalisiert wird, wird dafür keine Einwilligung abgefragt; verlangt ein Elternteil die Löschung von Daten, löschen wir sie sofort. Für Kinder gilt zusätzlich Art. 8 DSGVO, in der Türkei Art. 5 des Gesetzes Nr. 6698 (KVKK).</p>
     
     <h2>4. App-Berechtigungen</h2>
-    <p>Das Spiel nutzt nur diese Android-Berechtigungen: <b>Internet</b> (Onlineräume und Werbung), <b>Vibration</b> (Rückmeldung im Spiel, in den Einstellungen abschaltbar). Die Berechtigung für die Werbe-ID wurde bewusst aus der App entfernt. Kamera, Mikrofon, Standort, Kontakte oder Dateizugriff werden nicht angefragt.</p>
+    <p>Das Spiel nutzt nur diese Android-Berechtigungen: <b>Internet</b> (Onlineräume, Ranglisten, Geschenke und Werbung), <b>Vibration</b> (Rückmeldung im Spiel, in den Einstellungen abschaltbar) und <b>Google-Play-Abrechnung</b> (Diamanten kaufen). Die Berechtigung für die Werbe-ID wurde bewusst aus der App entfernt. Kamera, Mikrofon, Standort, Kontakte oder Dateizugriff werden nicht angefragt.</p>
     
     <h2>5. Weitergabe und Übermittlung in Drittländer</h2>
     <p>Wir geben Daten nur an die oben genannten Dienstleister weiter (Google LLC und verbundene Unternehmen). Diese Dienste können Daten auf Servern außerhalb der Türkei und Europas verarbeiten; die Übermittlung stützt sich auf Garantien wie die Standardvertragsklauseln von Google. Sofern nicht gesetzlich vorgeschrieben, geben wir deine Daten an niemanden sonst weiter und verkaufen sie nicht.</p>
@@ -221,9 +236,9 @@
     <p>Das Spiel ist für jedes Alter geeignet, auch für Kinder unter 13 Jahren. Zum Schutz der Privatsphäre von Kindern gilt:</p>
     <ul>
       <li>Kein Konto, kein Name, keine E-Mail, keine Telefonnummer, keine Fotos, kein Ton und kein Standort werden abgefragt.</li>
-      <li>Spieler können sich keine Nachrichten schreiben; Onlineräume und die Weltrangliste zeigen nur automatische Fischnamen.</li>
+      <li>Spieler können sich nichts schreiben; im Duell gibt es nur fertige Fisch-Gesichter und vorgegebene kurze Nachrichten. Onlineräume, die Weltrangliste und Geschenke zeigen nur automatische Fischnamen.</li>
       <li>Werbung wird nicht personalisiert, die Werbe-ID wird nicht genutzt, es erscheint nur Werbung mit „G“-Einstufung.</li>
-      <li>Es gibt keine Käufe mit echtem Geld. Anmeldung mit Google-Konto und Google Play Spiele werden nicht genutzt.</li>
+      <li>Diamanten zu kaufen ist freiwillig, und jeder Kauf läuft über die Zahlungsbestätigung von Google Play. Der Diamanten-Bildschirm erinnert Kinder daran, vor dem Kauf einen Erwachsenen zu fragen. Anmeldung mit Google-Konto und Google Play Spiele werden nicht genutzt.</li>
     </ul>
     <p>Diese Maßnahmen sollen COPPA in den USA, die DSGVO (Art. 8) in Europa und das KVKK in der Türkei erfüllen. Eltern können unter <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a> Auskunft über Daten ihres Kindes oder deren Löschung verlangen; alles auf dem Handy wird beim Deinstallieren der App gelöscht.</p>
     
@@ -231,7 +246,7 @@
     <p>Wo auch immer du lebst, kannst du uns schreiben, um Auskunft, Berichtigung oder Löschung deiner Daten, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit zu verlangen. Diese Rechte ergeben sich in Europa aus Art. 15–22 DSGVO, in der Türkei aus Art. 11 KVKK, in Brasilien aus dem LGPD und in einigen US-Bundesstaaten (z. B. Kalifornien) aus deren Datenschutzgesetzen. Außerdem kannst du dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
     <ul>
       <li>Daten auf deinem Handy: Deinstalliere die App oder lösche ihre Daten in den Android-Einstellungen.</li>
-      <li>Einträge aus Onlineräumen, Ranglisten-Punkte und anonyme ID: Schreib an <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>, gern mit Raumcode. Wir antworten spätestens innerhalb von 30 Tagen.</li>
+      <li>Einträge aus Onlineräumen, Ranglisten-Punkte, Geschenkcodes und anonyme ID: Schreib an <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>, gern mit Raumcode. Wir antworten spätestens innerhalb von 30 Tagen.</li>
       <li>Kalifornien und andere US-Bundesstaaten: Wir verkaufen keine personenbezogenen Daten und geben sie nicht für zielgerichtete Werbung weiter. Wenn du deine Rechte ausübst, wirst du nicht benachteiligt.</li>
     </ul>
     
@@ -246,7 +261,7 @@
   </article>
   <article data-lang="zh" lang="zh">
     <h1 class="t">隐私政策</h1>
-    <p class="meta">生效及最后更新日期：2026年12月14日</p>
+    <p class="meta">生效及最后更新日期：2026年12月15日</p>
     <p>本政策说明在 Google Play 上公开发布的 Android 游戏 <b>Şıpıdık!</b>（应用 ID <code>com.sipidik.oyun</code>，以下简称“本游戏”）处理哪些个人数据、出于什么目的以及如何处理。本游戏由一位独立开发者发布，该开发者是数据控制者（以下简称“我们”）。联系方式：<a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>。</p>
     <p>本游戏适合包括儿童在内的所有年龄段玩家，并按照 Google Play 家庭政策设计。本政策适用于你下载本游戏的所有国家和地区。本政策提供四种语言版本；如有不一致，以土耳其语版本为准。</p>
     
@@ -254,9 +269,9 @@
     <ul>
       <li>无需注册账号。我们不会索取你的姓名、邮箱、电话号码、通讯录、照片、麦克风或精确位置。</li>
       <li>你的游戏进度、设置和分数只保存在你自己的手机上。</li>
-      <li>游戏中没有真实货币购买。金币只能通过游玩或自愿观看广告获得，不能兑换成现金。</li>
+      <li>本游戏免费。你可以选择通过 Google Play 用真实货币购买<b>钻石</b>；付款完全由 Google Play 处理，我们永远看不到银行卡信息。金币通过游玩、观看广告或用钻石获得，不能兑换成现金。</li>
       <li>我们不会出售你的数据。所有广告都以儿童安全设置请求：不做个性化，不使用广告 ID，只展示适合所有观众（G 级）的广告。</li>
-      <li>在线房间和全球排行显示的是自动生成的小鱼名字，而不是玩家输入的名字。玩家之间无法互发消息。</li>
+      <li>在线房间和全球排行显示的是自动生成的小鱼名字，而不是玩家输入的名字。玩家之间不能打字聊天，只能发送现成的小鱼表情和预设短消息（如“打得好！”）。</li>
     </ul>
     
     <h2>1. 处理的数据、目的和保存期限</h2>
@@ -264,8 +279,10 @@
       <tr><th>数据</th><th>位置 / 提供方</th><th>目的</th><th>保存期限</th></tr>
       <tr><td>星星、金币、小鱼和盖子、强化道具、昵称、声音/语言设置、本地排行榜、每日连续记录</td><td>仅在你的手机上</td><td>运行游戏</td><td>直到你卸载应用或清除应用数据</td></tr>
       <tr><td>随机匿名用户 ID（无法识别你的身份）</td><td>Google Firebase Authentication</td><td>安全加入在线房间</td><td>保留至删除；可应要求立即删除</td></tr>
-      <tr><td>房间码、自动生成的小鱼名字（如“蓝色 42”）、所选小鱼、游戏动作、时间戳</td><td>Google Cloud Firestore</td><td>在玩家之间同步在线游戏</td><td>房间创建后自动删除（通常 1–3 天）</td></tr>
+      <tr><td>房间码、自动生成的小鱼名字（如“蓝色 42”）、所选小鱼、游戏动作、最近一次发送的预设表情、时间戳</td><td>Google Cloud Firestore</td><td>在玩家之间同步在线游戏</td><td>房间创建后自动删除（通常 1–3 天）</td></tr>
       <tr><td>全球排行：最佳成绩、所选小鱼、自动编号（如“金色 42”）、时间戳</td><td>Google Cloud Firestore</td><td>为玩家的最佳成绩排名</td><td>保留至删除；可应要求立即删除</td></tr>
+      <tr><td>礼物码：礼物类型、赠送者的小鱼名字和编号、随机 ID、领取状态</td><td>Google Cloud Firestore</td><td>把礼物准确地交付一次</td><td>保留至删除；可应要求立即删除</td></tr>
+      <tr><td>购买确认（Google Play 购买凭证和商品）</td><td>你的手机和 Google Play</td><td>发放钻石，防止同一笔购买重复发放</td><td>手机上保留至卸载；Google Play 按 Google 的规则</td></tr>
       <tr><td>设备/应用信息、IP 地址（大致国家/城市）、广告互动、诊断数据。<b>不使用</b>广告 ID。</td><td>Google AdMob（儿童安全设置）</td><td>展示和衡量非个性化激励广告、防止欺诈</td><td>按照 Google 的保存规则</td></tr>
       </table>
     <p>你在游戏中输入的名字只显示在你手机上的分数表中，不会发送到任何地方；全球排行只会收到小鱼名字、编号和分数。当你分享挑战码或房间码时，只有挑战码、游戏模式和分数会发送到你在分享菜单中选择的应用。</p>
@@ -273,11 +290,14 @@
     <h2>2. 广告</h2>
     <p>本游戏中只有<b>激励广告</b>：玩家自己点击按钮选择观看，并获得游戏内金币；不看广告也可以玩完整个游戏。没有打断游戏的强制广告，每天最多观看 8 次。广告由 Google AdMob 提供，并且<b>对所有玩家都以儿童安全设置请求</b>：“面向儿童的处理”和“未达同意年龄的用户”标记均已开启，广告内容限制为“G”级（适合所有观众）。因此广告不会个性化，不做兴趣广告或再营销，也不收集广告 ID。AdMob 是已自行认证符合 Google Play 家庭政策的广告网络。详情：<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用来自合作伙伴应用的信息</a>、<a href="https://policies.google.com/privacy">Google 隐私权政策</a>、<a href="https://firebase.google.com/support/privacy">Firebase 隐私</a>。</p>
     
+    <h2>购买</h2>
+    <p>购买钻石完全是可选的，不买钻石也能玩完整个游戏。付款通过 Google Play 进行，只有 Google 能看到银行卡和付款信息。我们只会收到购买已完成的确认和所购商品，并且不会把这些信息发送到手机以外的地方。价格会在购买前显示在 Google Play 页面上。退款按照 Google Play 的退款政策处理。家长可以在 Google Play 设置中（以及通过 Google Family Link）要求每次购买都输入密码或经过批准。</p>
+    
     <h2>3. 法律依据</h2>
     <p>我们处理数据的依据包括：提供你所请求的服务（订立和履行合同）、保障游戏安全和防止错误等正当利益，由于广告从不个性化，因此不会为广告征求同意；如果家长要求删除数据，我们会立即删除。这对应土耳其第 6698 号法律（KVKK）第 5 条以及欧盟 GDPR 第 6 条和第 8 条。</p>
     
     <h2>4. 应用权限</h2>
-    <p>本游戏只使用以下 Android 权限：<b>网络</b>（在线房间和广告）、<b>振动</b>（游戏内反馈，可在设置中关闭）。广告 ID 权限已被特意从应用中移除。本游戏不会请求相机、麦克风、位置、通讯录或文件访问权限。</p>
+    <p>本游戏只使用以下 Android 权限：<b>网络</b>（在线房间、排行、礼物和广告）、<b>振动</b>（游戏内反馈，可在设置中关闭）以及 <b>Google Play 结算</b>（购买钻石）。广告 ID 权限已被特意从应用中移除。本游戏不会请求相机、麦克风、位置、通讯录或文件访问权限。</p>
     
     <h2>5. 共享与跨境传输</h2>
     <p>我们只与上述服务提供方（Google LLC 及其关联公司）共享数据。这些服务可能在土耳其和欧洲以外的服务器上处理数据，并以 Google 的标准合同条款等保障措施进行传输。除法律要求外，我们不会与其他任何人共享你的数据，也不会出售你的数据。</p>
@@ -286,9 +306,9 @@
     <p>本游戏适合所有年龄段，包括 13 岁以下的儿童。为保护儿童隐私：</p>
     <ul>
       <li>不要求账号、姓名、邮箱、电话、照片、声音或位置。</li>
-      <li>玩家之间无法互发消息；在线房间和全球排行只显示自动生成的小鱼名字。</li>
+      <li>玩家之间不能打字聊天；对战中只能发送现成的小鱼表情和预设短消息。在线房间、全球排行和礼物只显示自动生成的小鱼名字。</li>
       <li>广告不做个性化，不使用广告 ID，只展示“G”级广告。</li>
-      <li>没有真实货币购买。不使用 Google 账号登录和 Google Play 游戏。</li>
+      <li>购买钻石是可选的，每笔购买都要经过 Google Play 的付款确认。钻石页面会提醒孩子购买前先问大人。不使用 Google 账号登录和 Google Play 游戏。</li>
     </ul>
     <p>这些做法旨在符合美国的 COPPA、欧洲的 GDPR（第 8 条）和土耳其的 KVKK。家长可以通过 <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a> 要求查看或删除与孩子有关的数据；卸载应用后，手机上的所有内容都会被删除。</p>
     
@@ -296,7 +316,7 @@
     <p>无论你身在何处，都可以联系我们，要求访问、更正或删除你的数据，限制或反对数据处理，以及获取可携带的数据副本。土耳其 KVKK 第 11 条、欧盟 GDPR 第 15–22 条、巴西 LGPD 以及美国部分州（例如加利福尼亚州）的隐私法律都承认这些权利。你也可以向当地的数据保护监管机构投诉。</p>
     <ul>
       <li>手机上的数据：卸载应用或在 Android 设置中清除应用数据即可。</li>
-      <li>在线房间记录、排行分数和匿名 ID：请发邮件至 <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>，如有房间码请一并提供。我们最迟会在 30 天内回复。</li>
+      <li>在线房间记录、排行分数、礼物码和匿名 ID：请发邮件至 <a href="mailto:selamicetin721@gmail.com">selamicetin721@gmail.com</a>，如有房间码请一并提供。我们最迟会在 30 天内回复。</li>
       <li>加利福尼亚州及美国其他州：我们不会出售个人信息，也不会为定向广告而共享个人信息。你行使权利不会受到区别对待。</li>
     </ul>
     
